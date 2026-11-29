@@ -2,3 +2,6 @@ node_modules
 .idea/
 .env
 .DS_Store
+
+# Backup of old history pages (reference only)
+history_bak/
