@@ -3,7 +3,7 @@
   "short_name": "Spartabots",
   "start_url": "/",
   "display": "browser",
-  "theme_color": "#101412",
-  "background_color": "#f7f8f6",
+  "theme_color": "#070908",
+  "background_color": "#070908",
   "icons": [{ "src": "/img/logo-512.png", "sizes": "512x512", "type": "image/png" }]
 }

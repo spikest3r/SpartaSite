@@ -33,8 +33,8 @@ img/, fonts/                                                          self-hoste
 ## Design rules (keep the site consistent)
 
 - Spacing comes only from the `--s-*` scale (4/8/16/24/32/48/64/96px).
-- One radius (`--radius`), no shadows, one accent color. Do not add new colors, radii or fonts.
-- Fonts: Barlow Condensed (headings) and Source Sans 3 (body), both SIL OFL, self-hosted.
+- One radius (`--radius`), no shadows. Palette is the 2026-2027 theme board: black `#070908`, white, and the four brand colors `#1A453B` (forest), `#48622D` (green), `#E8D7B3` (cream), `#D65327` (orange, the accent). Do not add new colors, radii or fonts.
+- Fonts (self-hosted, SIL OFL): Barlow Condensed Black Italic for headings (stands in for Scout Condensed), Figtree for body (stands in for Product Sans), Montserrat for buttons, nav and labels (stands in for Proxima Nova).
 
 ## Deploy
 
