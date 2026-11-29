@@ -37,3 +37,37 @@
     });
   });
 })();
+
+// Light/dark theme. The head script sets data-theme before first paint.
+// Without a saved choice, the theme follows the system setting and keeps following it.
+(function () {
+  var root = document.documentElement;
+  var button = document.querySelector("[data-theme-toggle]");
+  var meta = document.querySelector('meta[name="theme-color"]');
+  var query = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
+  var saved = function () {
+    try { var s = localStorage.getItem("theme"); return s === "light" || s === "dark" ? s : null; } catch (e) { return null; }
+  };
+  var apply = function (theme) {
+    root.dataset.theme = theme;
+    if (meta) meta.setAttribute("content", theme === "light" ? "#f4f2ec" : "#070908");
+    if (button) {
+      var label = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+      button.setAttribute("aria-label", label);
+      button.setAttribute("title", label);
+    }
+  };
+  if (button) {
+    button.hidden = false;
+    button.addEventListener("click", function () {
+      var next = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", next); } catch (e) { /* storage unavailable: keep for this page only */ }
+      apply(next);
+    });
+  }
+  if (query) {
+    var follow = function () { if (!saved()) apply(query.matches ? "light" : "dark"); };
+    if (query.addEventListener) query.addEventListener("change", follow);
+  }
+  apply(root.dataset.theme || "dark");
+})();
