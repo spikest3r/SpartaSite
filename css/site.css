@@ -194,6 +194,7 @@ h3 { font-size: 28px; line-height: 32px; font-weight: 800; }
 /* Panels */
 .panels { display: grid; gap: var(--s-5); }
 @media (min-width: 720px) { .panels--2 { grid-template-columns: repeat(2, 1fr); } .panels--3 { grid-template-columns: repeat(3, 1fr); } }
+.panels--1 { max-width: 36rem; margin-inline: auto; }
 .panel { display: flex; flex-direction: column; padding-top: var(--s-3); border-top: 3px solid var(--accent); }
 .panel img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); margin-bottom: var(--s-3); background: var(--ink); }
 .photo-ph { display: block; width: 100%; border-radius: var(--radius); background: var(--line); }
