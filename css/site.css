@@ -249,6 +249,7 @@ h3 { font-size: 28px; line-height: 32px; font-weight: 800; }
 .social a:hover { border-color: var(--accent); }
 .social svg { width: 20px; height: 20px; }
 .footer-legal { margin-top: var(--s-7); padding-top: var(--s-3); border-top: 1px solid var(--on-ink-muted); font-size: 14px; max-width: none; }
+.footer-credit { font-size: 11px; opacity: 0.55; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
