@@ -1,4 +1,7 @@
 node_modules
-client/.env
-server/.env
+.idea/
 .env
+.DS_Store
+
+# Backup of old history pages (reference only)
+history_bak/

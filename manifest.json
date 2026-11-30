@@ -1,0 +1,9 @@
+{
+  "name": "The Spartabots | Team 2976",
+  "short_name": "Spartabots",
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#070908",
+  "background_color": "#070908",
+  "icons": [{ "src": "/img/logo-512.png", "sizes": "512x512", "type": "image/png" }]
+}
