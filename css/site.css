@@ -131,7 +131,7 @@ h3 { font-size: 28px; line-height: 32px; font-weight: 800; }
 .nav a { display: block; padding: var(--s-3) 0; color: var(--strong); text-decoration: none; font: 700 20px/24px var(--font-ui); }
 .nav a[aria-current="page"] { color: var(--numeral); }
 
-@media (min-width: 840px) {
+@media (min-width: 960px) {
   .nav-toggle { display: none; }
   .nav { display: block; position: static; margin-left: auto; margin-right: var(--s-5); padding: 0; background: none; border: 0; }
   .nav ul { display: flex; gap: var(--s-5); }
@@ -231,6 +231,14 @@ h3 { font-size: 28px; line-height: 32px; font-weight: 800; }
   .season__year { font-size: 72px; }
 }
 .back { display: inline-block; margin-bottom: var(--s-5); font-family: var(--font-ui); font-weight: 700; }
+
+/* Outreach */
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s-4); margin: 0 0 var(--s-6); padding: 0; list-style: none; }
+@media (min-width: 720px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+.stats li { padding-top: var(--s-3); border-top: 3px solid var(--accent); }
+.stats strong { display: block; margin-bottom: var(--s-1); font: 900 clamp(40px, 11vw, 56px)/1 var(--font-head); font-style: italic; color: var(--numeral); }
+.stats span { display: block; font-size: 14px; line-height: 24px; color: var(--muted); }
+.split .stats { margin: var(--s-5) 0 0; }
 
 /* Footer (always dark forest in both themes) */
 .site-footer { position: relative; background: var(--ink); color: var(--on-ink-muted); font-size: 16px; line-height: 24px; }
