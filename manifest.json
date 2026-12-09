@@ -5,5 +5,11 @@
   "display": "browser",
   "theme_color": "#070908",
   "background_color": "#070908",
-  "icons": [{ "src": "/img/logo-512.png", "sizes": "512x512", "type": "image/png" }]
+  "icons": [
+    {
+      "src": "/img/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }

@@ -19,43 +19,225 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/fonts/barlow-condensed-900-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{var s=localStorage.getItem("theme");document.documentElement.dataset.theme=(s==="light"||s==="dark")?s:(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){document.documentElement.dataset.theme="dark"}</script>
+  <script>
+    try {
+      var s = localStorage.getItem("theme");
+      document.documentElement.dataset.theme = (s === "light" || s === "dark")
+        ? s
+        : (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    } catch (e) {
+      document.documentElement.dataset.theme = "dark";
+    }
+  </script>
   <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="/"><img class="brand__logo" src="/img/logo.png" alt="Spartabots home" width="120" height="40"></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/history/" aria-current="page">History</a></li><li class="nav-sub"><a href="/outreach/">Outreach</a><ul><li><a href="/outreach/local/">Local Outreach</a></li><li><a href="/outreach/international/">International Outreach</a></li><li><a href="/outreach/resource-library/">Resources</a></li></ul></li><li><a href="/sponsors/">Sponsors</a></li><li><a href="/join/">Join</a></li><li><a href="/software/">Software</a></li></ul></nav>
-<button class="theme-toggle" type="button" hidden data-theme-toggle aria-label="Switch to light theme" title="Switch to light theme"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <a class="brand" href="/">
+      <img class="brand__logo" src="/img/logo.png" alt="Spartabots home" width="120" height="40">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/history/" aria-current="page">History</a></li>
+        <li class="nav-sub"><a href="/outreach/">Outreach</a>
+          <ul>
+            <li><a href="/outreach/local/">Local Outreach</a></li>
+            <li><a href="/outreach/international/">International Outreach</a></li>
+            <li><a href="/outreach/resource-library/">Resources</a></li>
+          </ul>
+        </li>
+        <li><a href="/sponsors/">Sponsors</a></li>
+        <li><a href="/join/">Join</a></li>
+        <li><a href="/software/">Software</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" hidden data-theme-toggle aria-label="Switch to light theme" title="Switch to light theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+      </svg>
+    </button>
   </div>
 </header>
 <main id="main">
-<div class="container page-head">
-  <h1>History</h1>
-  <p class="lead">Every season since 2009, from our first regionals to the 2018 World Championship.</p>
-</div>
-<div class="container"><img class="page-image" src="/img/crowd.webp" alt="Spartabots members cheering in the stands" fetchpriority="high"></div><section class="section"><div class="container"><div>
-<article class="season"><div class="season__year">2026</div><div><h3><a href="/history/2026/" style="text-decoration:none">HADES</a></h3><p class="small">FIRST REBUILT</p><p>We won the FIRST Impact Award at the Sammamish Event for our continued international, regional, and local outreach. <a class="link" href="/history/2026/">Season details</a></p></div><img src="/img/history/2026.webp" alt="HADES, our 2026 robot" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2025</div><div><h3><a href="/history/2025/" style="text-decoration:none">ARES</a></h3><p class="small">FIRST REEFSCAPE</p><p>We won the PNW District Championship FIRST Impact Award, qualifying us to the World Championship for the first time since 2022. <a class="link" href="/history/2025/">Season details</a></p></div><img src="/img/history/2025.webp" alt="ARES, our 2025 robot" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2024</div><div><h3><a href="/history/2024/" style="text-decoration:none">ARTEMIS</a></h3><p class="small">FIRST CRESCENDO</p><p>Auburn Finalist and Creativity Award, and Sammamish Semi-Finalist. <a class="link" href="/history/2024/">Season details</a></p></div><img src="/img/artemis.webp" alt="Artemis, our 2024 robot" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2023</div><div><h3><a href="/history/2023/" style="text-decoration:none">ZEUS</a></h3><p class="small">FIRST CHARGED UP</p><p>Alliance 5 at Sammamish and Alliance 6 at Glacier Peak. <a class="link" href="/history/2023/">Season details</a></p></div><img src="/img/zeus.webp" alt="Zeus, our 2023 robot" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2022</div><div><h3><a href="/history/2022/" style="text-decoration:none">CHRONOS</a></h3><p class="small">FIRST RAPID REACT</p><p>Best district season: rank 4 in the PNW, with Finalist finishes at Auburn, Bonney Lake and the District Championship. <a class="link" href="/history/2022/">Season details</a></p></div><img src="/img/chronos.webp" alt="Chronos, our 2022 robot" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2020</div><div><h3><a href="/history/2020/" style="text-decoration:none">OLYMPUS</a></h3><p class="small">FIRST INFINITE RECHARGE</p><p>It was an event finalist at the Glacier Peak Event. <a class="link" href="/history/2020/">Season details</a></p></div><img src="/img/history/2020.webp" alt="OLYMPUS, our 2020 robot" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2019</div><div><h3><a href="/history/2019/" style="text-decoration:none">KHAOS</a></h3><p class="small">FIRST DESTINATION: DEEP SPACE</p><p>Khaos was a finalist at Auburn Mountainview, semifinalist at Glacier Peak, quarterfinalist at the PNW District Championship, and a finalist at the World Championship in the Hopper Division. <a class="link" href="/history/2019/">Season details</a></p></div><img src="/img/history/2019.webp" alt="KHAOS, our 2019 robot" loading="lazy" width="1280" height="853"></article>
-<article class="season season--major"><div class="season__year">2018</div><div><h3><a href="/history/2018/" style="text-decoration:none">HERMES</a></h3><p class="small">FIRST POWER UP!</p><p>Hermes is a World Champion and still sits in our build room today. <a class="link" href="/history/2018/">Season details</a></p></div><img src="/img/history/2018.webp" alt="HERMES, our 2018 robot" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2017</div><div><h3><a href="/history/2017/" style="text-decoration:none">STEAMWORKS</a></h3><p class="small">FIRST STEAMWORKS</p><p>It reached the quarterfinals at the Glacier Peak event. <a class="link" href="/history/2017/">Season details</a></p></div><img src="/img/history/2017.webp" alt="Spartabots robot from the 2017 season" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2016</div><div><h3><a href="/history/2016/" style="text-decoration:none">STRONGHOLD</a></h3><p class="small">FIRST STRONGHOLD</p><p>It won the Glacier Peak event as a backup for Alliance 1. <a class="link" href="/history/2016/">Season details</a></p></div><img src="/img/history/2016.webp" alt="Spartabots robot from the 2016 season" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2015</div><div><h3><a href="/history/2015/" style="text-decoration:none">RECYCLE RUSH</a></h3><p class="small">FIRST RECYCLE RUSH</p><p>It was a quarterfinalist at both Auburn Mountainview and Glacier Peak. <a class="link" href="/history/2015/">Season details</a></p></div><img src="/img/history/2015.webp" alt="Spartabots robot from the 2015 season" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2014</div><div><h3><a href="/history/2014/" style="text-decoration:none">AERIAL ASSIST</a></h3><p class="small">FIRST AERIAL ASSIST</p><p>The robot was a finalist at Glacier Peak and a quarterfinalist at Auburn. <a class="link" href="/history/2014/">Season details</a></p></div><img src="/img/history/2014.webp" alt="Spartabots robot from the 2014 season" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2013</div><div><h3><a href="/history/2013/" style="text-decoration:none">ULTIMATE ASCENT</a></h3><p class="small">FIRST ULTIMATE ASCENT</p><p>We finished the competition with an overall record of 7-4-0 and were ranked 15th. <a class="link" href="/history/2013/">Season details</a></p></div><img src="/img/history/2013.webp" alt="Spartabots robot from the 2013 season" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2012</div><div><h3><a href="/history/2012/" style="text-decoration:none">REBOUND RUMBLE</a></h3><p class="small">FIRST REBOUND RUMBLE</p><p>In week four of the season, we placed 38th at the Seattle Cascade Regional with a record of 3-8-0. <a class="link" href="/history/2012/">Season details</a></p></div><img src="/img/history/2012.webp" alt="Spartabots robot from the 2012 season" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2011</div><div><h3><a href="/history/2011/" style="text-decoration:none">LOGO MOTION</a></h3><p class="small">FIRST LOGO MOTION</p><p>In week 3 of the season, we were ranked 26th at the Seattle Olympic Regional with a record of 4-4-2. <a class="link" href="/history/2011/">Season details</a></p></div><img src="/img/history/2011.webp" alt="Spartabots robot from the 2011 season" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2010</div><div><h3><a href="/history/2010/" style="text-decoration:none">BREAKAWAY</a></h3><p class="small">FIRST BREAKAWAY</p><p>We were ranked 9th with a record of 7-3-2, making us the captain of an alliance for the first time in our history. <a class="link" href="/history/2010/">Season details</a></p></div><img src="/img/history/2010.webp" alt="Spartabots robot from the 2010 season" loading="lazy" width="1280" height="853"></article>
-<article class="season"><div class="season__year">2009</div><div><h3><a href="/history/2009/" style="text-decoration:none">LUNACY</a></h3><p class="small">FIRST LUNACY</p><p>We made our FRC debut at the Microsoft Seattle Regional. <a class="link" href="/history/2009/">Season details</a></p></div><span></span></article>
-</div></div></section>
+  <div class="container page-head">
+    <h1>History</h1>
+    <p class="lead">Every season since 2009, from our first regionals to the 2018 World Championship.</p>
+  </div>
+  <div class="container">
+    <img class="page-image" src="/img/crowd.webp" alt="Spartabots members cheering in the stands" fetchpriority="high">
+  </div>
+  <section class="section">
+    <div class="container">
+      <div>
+        <article class="season">
+          <div class="season__year">2026</div>
+          <div>
+            <h3><a href="/history/2026/" style="text-decoration:none">HADES</a></h3>
+            <p class="small">FIRST REBUILT</p>
+            <p>We won the FIRST Impact Award at the Sammamish Event for our continued international, regional, and local outreach. <a class="link" href="/history/2026/">Season details</a></p>
+          </div>
+          <img src="/img/history/2026.webp" alt="HADES, our 2026 robot" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2025</div>
+          <div>
+            <h3><a href="/history/2025/" style="text-decoration:none">ARES</a></h3>
+            <p class="small">FIRST REEFSCAPE</p>
+            <p>We won the PNW District Championship FIRST Impact Award, qualifying us to the World Championship for the first time since 2022. <a class="link" href="/history/2025/">Season details</a></p>
+          </div>
+          <img src="/img/history/2025.webp" alt="ARES, our 2025 robot" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2024</div>
+          <div>
+            <h3><a href="/history/2024/" style="text-decoration:none">ARTEMIS</a></h3>
+            <p class="small">FIRST CRESCENDO</p>
+            <p>Auburn Finalist and Creativity Award, and Sammamish Semi-Finalist. <a class="link" href="/history/2024/">Season details</a></p>
+          </div>
+          <img src="/img/artemis.webp" alt="Artemis, our 2024 robot" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2023</div>
+          <div>
+            <h3><a href="/history/2023/" style="text-decoration:none">ZEUS</a></h3>
+            <p class="small">FIRST CHARGED UP</p>
+            <p>Alliance 5 at Sammamish and Alliance 6 at Glacier Peak. <a class="link" href="/history/2023/">Season details</a></p>
+          </div>
+          <img src="/img/zeus.webp" alt="Zeus, our 2023 robot" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2022</div>
+          <div>
+            <h3><a href="/history/2022/" style="text-decoration:none">CHRONOS</a></h3>
+            <p class="small">FIRST RAPID REACT</p>
+            <p>Best district season: rank 4 in the PNW, with Finalist finishes at Auburn, Bonney Lake and the District Championship. <a class="link" href="/history/2022/">Season details</a></p>
+          </div>
+          <img src="/img/chronos.webp" alt="Chronos, our 2022 robot" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2020</div>
+          <div>
+            <h3><a href="/history/2020/" style="text-decoration:none">OLYMPUS</a></h3>
+            <p class="small">FIRST INFINITE RECHARGE</p>
+            <p>It was an event finalist at the Glacier Peak Event. <a class="link" href="/history/2020/">Season details</a></p>
+          </div>
+          <img src="/img/history/2020.webp" alt="OLYMPUS, our 2020 robot" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2019</div>
+          <div>
+            <h3><a href="/history/2019/" style="text-decoration:none">KHAOS</a></h3>
+            <p class="small">FIRST DESTINATION: DEEP SPACE</p>
+            <p>Khaos was a finalist at Auburn Mountainview, semifinalist at Glacier Peak, quarterfinalist at the PNW District Championship, and a finalist at the World Championship in the Hopper Division. <a class="link" href="/history/2019/">Season details</a></p>
+          </div>
+          <img src="/img/history/2019.webp" alt="KHAOS, our 2019 robot" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season season--major">
+          <div class="season__year">2018</div>
+          <div>
+            <h3><a href="/history/2018/" style="text-decoration:none">HERMES</a></h3>
+            <p class="small">FIRST POWER UP!</p>
+            <p>Hermes is a World Champion and still sits in our build room today. <a class="link" href="/history/2018/">Season details</a></p>
+          </div>
+          <img src="/img/history/2018.webp" alt="HERMES, our 2018 robot" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2017</div>
+          <div>
+            <h3><a href="/history/2017/" style="text-decoration:none">STEAMWORKS</a></h3>
+            <p class="small">FIRST STEAMWORKS</p>
+            <p>It reached the quarterfinals at the Glacier Peak event. <a class="link" href="/history/2017/">Season details</a></p>
+          </div>
+          <img src="/img/history/2017.webp" alt="Spartabots robot from the 2017 season" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2016</div>
+          <div>
+            <h3><a href="/history/2016/" style="text-decoration:none">STRONGHOLD</a></h3>
+            <p class="small">FIRST STRONGHOLD</p>
+            <p>It won the Glacier Peak event as a backup for Alliance 1. <a class="link" href="/history/2016/">Season details</a></p>
+          </div>
+          <img src="/img/history/2016.webp" alt="Spartabots robot from the 2016 season" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2015</div>
+          <div>
+            <h3><a href="/history/2015/" style="text-decoration:none">RECYCLE RUSH</a></h3>
+            <p class="small">FIRST RECYCLE RUSH</p>
+            <p>It was a quarterfinalist at both Auburn Mountainview and Glacier Peak. <a class="link" href="/history/2015/">Season details</a></p>
+          </div>
+          <img src="/img/history/2015.webp" alt="Spartabots robot from the 2015 season" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2014</div>
+          <div>
+            <h3><a href="/history/2014/" style="text-decoration:none">AERIAL ASSIST</a></h3>
+            <p class="small">FIRST AERIAL ASSIST</p>
+            <p>The robot was a finalist at Glacier Peak and a quarterfinalist at Auburn. <a class="link" href="/history/2014/">Season details</a></p>
+          </div>
+          <img src="/img/history/2014.webp" alt="Spartabots robot from the 2014 season" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2013</div>
+          <div>
+            <h3><a href="/history/2013/" style="text-decoration:none">ULTIMATE ASCENT</a></h3>
+            <p class="small">FIRST ULTIMATE ASCENT</p>
+            <p>We finished the competition with an overall record of 7-4-0 and were ranked 15th. <a class="link" href="/history/2013/">Season details</a></p>
+          </div>
+          <img src="/img/history/2013.webp" alt="Spartabots robot from the 2013 season" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2012</div>
+          <div>
+            <h3><a href="/history/2012/" style="text-decoration:none">REBOUND RUMBLE</a></h3>
+            <p class="small">FIRST REBOUND RUMBLE</p>
+            <p>In week four of the season, we placed 38th at the Seattle Cascade Regional with a record of 3-8-0. <a class="link" href="/history/2012/">Season details</a></p>
+          </div>
+          <img src="/img/history/2012.webp" alt="Spartabots robot from the 2012 season" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2011</div>
+          <div>
+            <h3><a href="/history/2011/" style="text-decoration:none">LOGO MOTION</a></h3>
+            <p class="small">FIRST LOGO MOTION</p>
+            <p>In week 3 of the season, we were ranked 26th at the Seattle Olympic Regional with a record of 4-4-2. <a class="link" href="/history/2011/">Season details</a></p>
+          </div>
+          <img src="/img/history/2011.webp" alt="Spartabots robot from the 2011 season" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2010</div>
+          <div>
+            <h3><a href="/history/2010/" style="text-decoration:none">BREAKAWAY</a></h3>
+            <p class="small">FIRST BREAKAWAY</p>
+            <p>We were ranked 9th with a record of 7-3-2, making us the captain of an alliance for the first time in our history. <a class="link" href="/history/2010/">Season details</a></p>
+          </div>
+          <img src="/img/history/2010.webp" alt="Spartabots robot from the 2010 season" loading="lazy" width="1280" height="853">
+        </article>
+        <article class="season">
+          <div class="season__year">2009</div>
+          <div>
+            <h3><a href="/history/2009/" style="text-decoration:none">LUNACY</a></h3>
+            <p class="small">FIRST LUNACY</p>
+            <p>We made our FRC debut at the Microsoft Seattle Regional. <a class="link" href="/history/2009/">Season details</a></p>
+          </div>
+          <span></span>
+        </article>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -64,9 +246,23 @@
         <p class="footer-name">Skyline Spartabots</p>
         <p>FIRST Robotics Competition Team 2976, a student-run robotics club at Skyline High School in Sammamish, Washington.</p>
         <div class="social">
-          <a href="https://www.youtube.com/spartabots" aria-label="Spartabots on YouTube" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
-          <a href="https://www.instagram.com/spartabots2976" aria-label="Spartabots on Instagram" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-          <a href="https://www.twitter.com/spartabots" aria-label="Spartabots on X (Twitter)" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+          <a href="https://www.youtube.com/spartabots" aria-label="Spartabots on YouTube" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/spartabots2976" aria-label="Spartabots on Instagram" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="https://www.twitter.com/spartabots" aria-label="Spartabots on X (Twitter)" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z" />
+            </svg>
+          </a>
         </div>
       </div>
       <div>
