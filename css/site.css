@@ -1106,6 +1106,15 @@ h3 {
   gap: var(--s-6) var(--s-5);
 }
 
+/* An odd card out in a two-column hub sits centered under the row, at column width. */
+@media (min-width: 720px) {
+  .outreach-hub.panels--2 > .panel:last-child:nth-child(odd):not(:first-child) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - var(--s-5)) / 2);
+  }
+}
+
 .outreach-hub .panel__media {
   display: block;
 }
