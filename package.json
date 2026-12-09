@@ -1,0 +1,9 @@
+{
+  "name": "spartabots-site",
+  "private": true,
+  "scripts": {
+    "assemble": "node scripts/assemble.mjs",
+    "deploy:preview": "npm run assemble && wrangler pages deploy --branch outreach --commit-dirty=true",
+    "deploy:prod": "npm run assemble && wrangler pages deploy --branch main --commit-dirty=true"
+  }
+}
