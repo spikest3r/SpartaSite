@@ -1,0 +1,6 @@
+{
+  // Cloudflare Pages project (direct upload). Deploy with: npm run deploy:preview / deploy:prod
+  "name": "spartabots",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-09"
+}

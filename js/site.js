@@ -46,7 +46,12 @@
   var meta = document.querySelector('meta[name="theme-color"]');
   var query = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
   var saved = function () {
-    try { var s = localStorage.getItem("theme"); return s === "light" || s === "dark" ? s : null; } catch (e) { return null; }
+    try {
+      var s = localStorage.getItem("theme");
+      return s === "light" || s === "dark" ? s : null;
+    } catch (e) {
+      return null;
+    }
   };
   var apply = function (theme) {
     root.dataset.theme = theme;
@@ -61,12 +66,18 @@
     button.hidden = false;
     button.addEventListener("click", function () {
       var next = root.dataset.theme === "dark" ? "light" : "dark";
-      try { localStorage.setItem("theme", next); } catch (e) { /* storage unavailable: keep for this page only */ }
+      try {
+        localStorage.setItem("theme", next);
+      } catch (e) {
+        /* storage unavailable: keep for this page only */
+      }
       apply(next);
     });
   }
   if (query) {
-    var follow = function () { if (!saved()) apply(query.matches ? "light" : "dark"); };
+    var follow = function () {
+      if (!saved()) apply(query.matches ? "light" : "dark");
+    };
     if (query.addEventListener) query.addEventListener("change", follow);
   }
   apply(root.dataset.theme || "dark");

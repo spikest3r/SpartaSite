@@ -5,3 +5,8 @@ node_modules
 
 # Backup of old history pages (reference only)
 history_bak/
+
+outreach-page-ref/
+# Cloudflare Pages build output
+dist/
+.wrangler/
