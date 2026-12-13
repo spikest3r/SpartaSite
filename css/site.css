@@ -660,6 +660,51 @@ h3 {
   }
 } /* long words like "International" fit 320px phones */
 
+.sponsor-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--s-5) 0 0;
+}
+
+.sponsor-list li {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: var(--s-5);
+  padding-block: var(--s-4);
+  border-top: 1px solid var(--line);
+  font: 700 clamp(22px, 2.5vw, 32px)/1.2 var(--font-ui);
+  color: var(--strong);
+}
+
+.sponsor-list img {
+  width: 100%;
+  max-width: 380px;
+  height: 136px;
+  padding: 18px 28px;
+  object-fit: contain;
+  background: white;
+  border-radius: var(--radius);
+}
+
+:root[data-theme="light"] .sponsor-list img {
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 719px) {
+  .sponsor-list li {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: var(--s-3);
+    text-align: center;
+  }
+
+  .sponsor-list img {
+    max-width: 320px;
+    height: 116px;
+  }
+}
+
 .page-image {
   display: block;
   width: 100%;
